@@ -22,9 +22,9 @@ def call_openrouter(system_prompt, user_input):
     )
     return response.choices[0].message.content
 
-print("=" * 60)
-print("      Merge and Conflict Resolution in OPENROUTER Project")
-print("=" * 60)
+print("=" * 55)
+print("      Merge and Conflict testing in OPENROUTER Project")
+print("=" * 55)
 
 print("""
 Select Prompt Type

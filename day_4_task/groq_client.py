@@ -11,9 +11,9 @@ def get_system_prompt(choice):
     return SYSTEM_PROMPTS.get(choice)
 
 
-print("=" * 60)
-print("         Merge and Conflict Resolution in GROQ Project")
-print("=" * 60)
+print("=" * 55)
+print("         Merge and Conflict testing in GROQ Project")
+print("=" * 55)
 
 print("""
 Select Prompt Type
