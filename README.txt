@@ -24,3 +24,19 @@ Completed Work:
     -Documented prompt engineering techniques and best practices.
     -Committed all Day 2 improvements to Git and pushed the updated project to GitHub.
 
+day 3 (Chat looping and git branching)
+    -Converted the single-response script into an interactive chat loop.
+    -Moved the System Prompt into a separate configuration file for better maintainability.
+    -Configured the application to load the System Prompt dynamically from the config file.
+    -Created separate Git branches for each exercise instead of working directly on the main branch.
+    -Tested the chat loop with multiple prompts to ensure consistent responses.
+    -Verified the new project structure and branch workflow.
+    -Committed all Day 3 changes and pushed the updated branches to GitHub.
+
+day 4 (Error handling & Git workflow)
+    -Improved the application's stability by handling exceptions gracefully instead of allowing unexpected crashes.
+    -Built a meaningful Git commit history with descriptive commit messages.
+    -Created a merge conflict manually by modifying the same file across different branches.
+    -Successfully resolved the merge conflict and verified the merged code.
+    -Tested the application after conflict resolution to ensure everything worked correctly.
+    -Committed all Day 4 changes and pushed the updated project to GitHub.
